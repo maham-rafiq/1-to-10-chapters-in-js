@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connecting</title>
+</head>
+<body>
+    <script>
+        //_____________________chapter 1 __________________________________
+        alert("please enter a valid password");
+        document.write("welcome to chapter 1");
+        document.write("<br>");
+        document.write("welcome to js land... <br> happy coding!");
+        alert("Welcome to js Land...");
+        alert("Happy coding");
+        //_____________________chapter 1 complete_____________________________
+        //____________________chapter 2__________________________________________
+        var username;
+         username = "Hello World";
+        alert(username);
+        var age;
+         age= "15 years old";
+        alert(age);
+        var development;
+         development = "Certified Mobile Applicatiion Development";
+        alert(development);
+        var pizzamessage="PIZZA\n PIZZ\n PIZ\n PI\n P";
+        alert(pizzamessage);
+        var email= "example@example.com";
+        alert ("My Email address is " + email);
+        var book;
+        book = "A Smarter way to learn javascript";
+        alert ("I am trying to learn from the book" + book);
+        document.write("Yah ! I can write HTML content through Javascript");
+                 document.write("<br>");
+        var messages = "i can show this message in alert and brower";
+        alert (messages);
+        document.write(messages);
+        //___________________________________chapter 2 complete____________________________
+        //___________________________chapter 3 ___________________________________
+        var age2 = 15;
+        alert("I am" + age2 + " years old");
+        var visitCount = 14;
+        alert ("You have visited this site" + visitCount + "times");
+       document.write("You have visited this site " + visitCount + " times");
+       document.write("<br>");
+       var birthyear = 2007;
+       document.write("My birth year is " +birthyear +"<br>");
+       document.write("Data type of my declared variable is " + typeof birthyear);
+       var visitorName = "John Doe";
+       var productTitle = "T-shirts(s)";
+       var quantity = 5;
+       document.write(visitorName + "ordered" + quantity + " " + productTitle + " on XYZ clothing store"); 
+     //  ________________________________chapter 3 complete_______________________________________
+    //____________________________chapter 4________________________________________________________
+    var firstName, lastName, age;
+    var legalName = "$name, _name, user1, myVariable, fullName";
+    var illegalNames = "1name, @user, var, alert, user-name";
+    document.write("<h1> Rules for naming JS variables </h1>");
+    document.write("<p> variables name can only contain letters, numbers, $ and <b>my_Variable </p>");
+        document.write("<p> variables must begin with a letter, $ or _. for exapmple: <b>$name, _name or name </b> </p>");
+        document.write ("<p> Variable names are case sensitive </p>");
+        document.write("<p> variable names should'nt be JS reserved keywords </p>");
+        document.write("<br> <b> 5 legal variable names:</b>" +legalName);
+        document.write("<br><b>5 ILLegal variable names:</b>" + illegalNames);
+    //_____________________________chapter 4 complete___________________________________
+    //____________________________chapter 5________________________________________
+    var num1 =5;
+    var num2 = 3;
+    var sum = num1+num2;
+    document.write("the num1 is"+ num1 + " the num2 is "+ num2+ " and the sum is"+ sum);
+    var sum = num1-num2;
+    document.write("<br>");
+    document.write("the subtraction answer is" + sum);
+    var sum = num1*num2;
+    document.write("<br>");
+    document.write("the multilpication answer is" + sum);
+    var sum = num1/num2;
+    document.write("<br>");
+    document.write("the devision answer is" + sum);
+    var sum = num1%num2;
+    document.write("<br>");
+    document.write("the modulus answer is" + sum +"<br>");
+    var num;
+    document.write("value after variable declaration is: " + num + "<br>");
+num =5;
+document.write("Initial value: " + num + "<br>");
+num++;
+document.write("value after increment is:" +num + "<br>");
+num = num + 7;
+document.write("value after addition is:" +num + "<br>");
+num--;
+document.write("value after decrement is:" +num + "<br>");
+var reminder = num%3;
+document.write("The reminder is:" + reminder + "<br>");
+var ticketPrice = 600;
+var numberOfTickets =5;
+var totalCost = ticketPrice*numberOfTickets;
+document.write ( ticketPrice + " total cost to buy " + numberOfTickets + " tickets to a movie is " + totalCost + "PKR");
+var tablenum =4;
+document.write("<h2> Table of" + tablenum + "</h2>");
+document.write(tablenum + " * 1 =" + (tablenum * 1) + "<br>"); 
+document.write(tablenum + " * 2 =" + (tablenum * 2) + "<br>"); 
+document.write(tablenum + " * 3 =" + (tablenum * 3) + "<br>"); 
+document.write(tablenum + " * 4 =" + (tablenum * 4) + "<br>"); 
+document.write(tablenum + " * 5 =" + (tablenum * 5) + "<br>"); 
+document.write(tablenum + " * 6 =" + (tablenum * 6) + "<br>"); 
+document.write(tablenum + " * 7 =" + (tablenum * 7) + "<br>"); 
+document.write(tablenum + " * 8 =" + (tablenum * 8) + "<br>"); 
+document.write(tablenum + " * 9 =" + (tablenum * 9) + "<br>"); 
+document.write(tablenum + " * 10 =" + (tablenum * 10) + "<br>"); 
+    var celsius = 30;
+    var fahrenheit = (celsius * 9/5) + 32;
+    document.write(celsius + "°C is " + fahrenheit + "°F<br>");
+
+    var fahrenheit2 = 86;
+    var celsius2 = (fahrenheit2 - 32) * 5 / 9;
+    document.write(fahrenheit2 + "°F is " + celsius2 + "°C");
+
+    var customerName = "Ali";
+     var item1 = "Shoes";
+     var price1 = 2500;
+     var quantity1 = 2;
+
+     var item2 = "T-Shirt";
+    var price2 = 1500;
+     var quantity2 = 1;
+     var total1 = price1 * quantity1;
+    var total2 = price2 * quantity2;
+     var grandTotal = total1 + total2;
+     document.write("<h3>Customer: ali" + customerName + "</h3>");
+     document.write("<p>Item 1: " + item1 + " shoes " + quantity1 + " x Rs. 1" + price1 + " =  Rs. " + total1 + "</p>");
+     document.write("<p>Item 2: " + item2 + " T-shirt" + quantity2 + " x Rs.2 " + price2 + " = Rs. " + total2 + "</p>");
+     document.write("<hr>");
+     document.write("<h3>Total Amount Payable: Rs. " + grandTotal + "</h3>");
+    var totalmarks =980;
+    var obtainedmarks = 804;
+    var percentage = (obtainedmarks/totalmarks)*100;
+     document.write("totalmarks" + totalmarks + "<br>" + "obtained marks" + obtainedmarks + "<br>"+"percentage" + percentage + "<br>");
+    document.write("<h2> Currency in PKR </h2>" +"<br>");
+    var totalPKR = (10 * 104.80 +25 *28);
+    document.write("Total currency in  PKR" + totalPKR +"<br>");
+    var arthemetic = 6;
+    var result=((arthemetic+5)*10/2);
+    document.write("the result is" + result);
+    var currentYear = 2025;
+    var birth = 2007;
+    var age = currentYear-birth;
+    document.write("currentyear"+ currentYear + "<br>"+"birthyear" + birth + "<br>"+"my age is"+ age + "<br>");
+    var radius = 20;
+    var pi = 3.142;
+    var circumference = 2 * pi * radius;
+    var area = pi * radius * radius;
+    document.write("Radius of a circle:" +radius +"<br>");
+    document.write("the circumference is :" +circumference.toFixed(2) +"<br>");
+        document.write("the area is :" +area.toFixed(2) +"<br>");
+    var favouriteSnake = "lays";
+    var currentAge = 18;
+    var maxAge=80;
+    var amountDay = 2;
+    var yearsRemaining= maxAge-currentAge;
+    var totalRequired = yearsRemaining * 365 * amountDay;
+    document.write("favouritesnake" + favouriteSnake + "<br>" + "currentage"+ currentAge + "<br>"+" Estimated maximum age" +maxAge + "<br>" +"Amount of snakes per day" + amountDay + "<br>" +"you will need" + yearsRemaining + "to lays"+" you until the ripe old age of " +totalRequired + "<br>")
+// __________________________________chapter 5 complete________________________________________________
+// ______________________________________chapter 6 to 9 __________________________________________________
+        var a = 10;
+
+        document.write("The value of a is: " + a + "<br><br>");
+
+        document.write("The value of ++a is: " + (++a) + "<br>");
+        document.write("Now the value of a is: " + a + "<br><br>");
+
+        document.write("The value of a++ is: " + (a++) + "<br>");
+        document.write("Now the value of a is: " + a + "<br><br>");
+
+        document.write("The value of --a is: " + (--a) + "<br>");
+        document.write("Now the value of a is: " + a + "<br><br>");
+
+        document.write("The value of a-- is: " + (a--) + "<br>");
+        document.write("Now the value of a is: " + a + "<br>");
+        var a =2;
+        var b =1;
+        var result = --a - --b + ++b + b--;
+                document.write( "a is " + a);
+                document.write("<br>");
+                document.write( "b is " + b);
+                document.write("<br>");
+        document.write( "the result is " + result);
+        var userName = prompt("Enter your name:");
+  document.write("Hello, " + userName + "! Welcome to our website.");
+        var number = prompt("Enter a number for multiplication table:", 5);
+        document.write("<h3>Multiplication Table of " + number + "</h3>");
+        document.write(number + " x 1 = " + (number * 1) + "<br>");
+        document.write(number + " x 2 = " + (number * 2) + "<br>");
+        document.write(number + " x 3 = " + (number * 3) + "<br>");
+        document.write(number + " x 4 = " + (number * 4) + "<br>");
+        document.write(number + " x 5 = " + (number * 5) + "<br>");
+        document.write(number + " x 6 = " + (number * 6) + "<br>");
+        document.write(number + " x 7 = " + (number * 7) + "<br>");
+        document.write(number + " x 8 = " + (number * 8) + "<br>");
+        document.write(number + " x 9 = " + (number * 9) + "<br>");
+        document.write(number + " x 10 = " + (number * 10) + "<br>");
+        var subject1 = prompt("Enter name of first subject:");
+        var subject2 = prompt("Enter name of second subject:");
+        var subject3 = prompt("Enter name of third subject:");
+        var totalMarksPerSubject = 100;
+        var marks1 = parseInt(prompt("Enter obtained marks for " + subject1));
+        var marks2 = parseInt(prompt("Enter obtained marks for " + subject2));
+        var marks3 = parseInt(prompt("Enter obtained marks for " + subject3));
+        var totalObtained = marks1 + marks2 + marks3;
+        var totalMarks = totalMarksPerSubject * 3;
+        var percentage1 = (marks1 / totalMarksPerSubject) * 100;
+        var percentage2 = (marks2 / totalMarksPerSubject) * 100;
+        var percentage3 = (marks3 / totalMarksPerSubject) * 100;
+        var overallPercentage = (totalObtained / totalMarks) * 100;
+        document.write("<h2>Marks Sheet</h2>");
+        document.write("<table border='1' cellpadding='5'>");
+        document.write("<tr><th>Subject</th><th>Total Marks</th><th>Obtained Marks</th><th>Percentage</th></tr>");
+        document.write("<tr><td>" + subject1 + "</td><td>100</td><td>" + marks1 + "</td><td>" + percentage1.toFixed(0) + "%</td></tr>");
+        document.write("<tr><td>" + subject2 + "</td><td>100</td><td>" + marks2 + "</td><td>" + percentage2.toFixed(0) + "%</td></tr>");
+        document.write("<tr><td>" + subject3 + "</td><td>100</td><td>" + marks3 + "</td><td>" + percentage3.toFixed(0) + "%</td></tr>");
+        document.write("<tr><th>Total</th><th>" + totalMarks + "</th><th>" + totalObtained + "</th><th>" + overallPercentage.toFixed(0) + "%</th></tr>");
+        document.write("</table>");
+            var city = prompt("Enter your city name");
+            if(city.toLocaleLowerCase()=== "karachi"){
+                alert("Welcome to city of lights");
+            }
+            var gender = prompt("Enter your gender (male/female)");
+            if(gender. toLocaleLowerCase()=== "male"){
+                alert ("good morning sir");
+            } else if (gender. toLocaleLowerCase()=== "female"){
+                alert ("good morning Ma'am");
+            }else{
+                alert ("please enter male or female");
+            }
+            var signal = prompt("Enter traffic signal colour (red, yellow, green)");
+            if(signal.toLocaleLowerCase()=="red"){
+                alert ("Must Stop");
+            }else if(signal.toLocaleLowerCase()=="yellow"){
+                alert ("Ready to move");
+            }else if(signal.toLocaleLowerCase()=="green"){
+                alert ("Move now");
+            }else{
+                alert("Invalid color. please enter red , yellow or green");
+            }
+            var fuel = prompt("Enter remaining fuel in your car (in litres):");
+
+            if (parseFloat(fuel) < 0.25) {
+            alert("Please refill the fuel in your car");
+            }
+            var a = 4;
+if (++a === 5) {
+  alert("given condition for variable a is true");
+}
+var b = 82;
+
+if (b++ == 83) {
+    alert("given condition for variable b is true");
+}
+
+var c = 12;
+
+if (c++ === 13) {
+    alert("condition 1 is true");
+}
+
+if (c === 13) {
+    alert("condition 2 is true");
+}
+
+if (++c < 14) {
+    alert("condition 3 is true");
+}
+
+if (c === 14) {
+    alert("condition 4 is true");
+}
+var materialCost = 20000;
+
+var laborCost = 2000; var totalCost = materialCost + laborCost; if (totalCost -laborCost + materialCost) { 
+    alert ("The cos Jabo equals");
+
+}
+
+ if (true) {
+
+alert("True");
+ }
+
+if (false) {
+
+alert("False");
+
+}
+if("car" < "cat"){
+    alert("car is smaller than cat");
+}
+var subject1 = +prompt("Enter marks of subject 1:");
+        var subject2 = +prompt("Enter marks of subject 2:");
+        var subject3 = +prompt("Enter marks of subject 3:");
+        var totalMarks = +prompt("Enter total marks:");
+var marksObtained = subject1 + subject2 + subject3;
+        var percentage = (marksObtained / totalMarks) * 100;
+
+        var grade = "";
+        var remarks = "";
+        if (percentage >= 80) {
+            grade = "A-one";
+            remarks = "Excellent";
+        } else if (percentage >= 70) {
+            grade = "A";
+            remarks = "Good";
+        } else if (percentage >= 60) {
+            grade = "B";
+            remarks = "You need to improve";
+        } else {
+            grade = "Fail";
+            remarks = "Sorry";
+        }
+document.write("<h1>Marks Sheet</h1>");
+        document.write("Total Marks: " + totalMarks + "<br>");
+        document.write("Marks Obtained: " + marksObtained + "<br>");
+        document.write("Percentage: " + percentage.toFixed(2) + "%<br>");
+        document.write("Grade: " + grade + "<br>");
+        document.write("Remarks: " + remarks + "<br>");
+var secretNumber = 7;
+var guess = +prompt("guess the secrete number between (1 to 1o)");
+if(guess === secretNumber){
+    alert("Bingo correct");
+} else if
+(guess +1 ===secretNumber || gurss-1===secretNumber){
+    alert ("so close");
+}
+else{
+    alert ("Try again");
+}
+var number = +prompt("Enter a number to check if it's divisible by 3:");
+
+    if (number % 3 === 0) {
+      alert("Yes, the number is divisible by 3.");
+    } else {
+      alert("No, the number is not divisible by 3.");
+    }
+var inputNumber = +prompt("Enter a number to check even or odd:");
+
+    if (inputNumber % 2 === 0) {
+      alert("The number is Even.");
+    } else {
+      alert("The number is Odd.");
+    }
+        var temperature = +prompt("Enter the temperature:");
+        if (temperature > 40) {
+            alert("It is too hot outside.");
+        } else if (temperature > 30) {
+            alert("The Weather today is Normal.");
+        } else if (temperature > 20) {
+            alert("Today's Weather is cool.");
+        } else if (temperature > 10) {
+            alert("OMG! Today's weather is so Cool.");
+        } else {
+            alert("It's very cold today!");
+        }
+                var num1 = +prompt("Enter the first number:");
+        var num2 = +prompt("Enter the second number:");
+        var operator = prompt("Enter operation (+, -, *, /, %):");
+if (operator === "+") {
+            result = num1 + num2;
+        } else if (operator === "-") {
+            result = num1 - num2;
+        } else if (operator === "*") {
+            result = num1 * num2;
+        } else if (operator === "/") {
+            result = num1 / num2;
+        } else if (operator === "%") {
+            result = num1 % num2;
+        } else {
+            result = "Invalid operator";
+        }
+       document.write("Result: " + result);
+// ______________________________complete_______________________________________________________
+        </script>
+</body>
